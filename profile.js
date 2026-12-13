@@ -1,3 +1,9 @@
+const existingProfile = JSON.parse(localStorage.getItem("calTrackerProfile"));
+
+if (existingProfile) {
+ window.location.replace("dashboard.html")
+}
+
 // This is to get the form from the HTML
 const profileForm = document.getElementById("profileForm");
 
