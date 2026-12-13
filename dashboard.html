@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  <header>
+    <h1>CalTracker</h1>
+    <p>Your Daily Overview</p>
+    <p id="currentDate"></p>
+    <link rel="stylesheet" href="dashboard.css">
+
+  </header>
+  <main>
+    <section id="progressSection">
+      <h2>Today's Progress</h2>
+      
+      <p>Calories Consumed</p>
+      <p id="caloriesConsumed">0/0 Kcal</p>
+      <div id="progressBar">
+        <div id="progress"></div>
+      </div>
+      <p id="remainingCalories">0 kcal Remaining</p>
+      
+    </section>
+    <section id="summarySection">
+      <div class="summaryCard">
+        <h3>Daily Target</h3>
+        <p id="DailyTarget">0</p>
+        <p>Calories</p>
+      </div>
+      <div class="summaryCard">
+        <h3>Food Entries</h3>
+        <p id="foodEntryCount">0</p>
+        <p>Today</p>
+        
+      </div>
+    </section>
+    <section id="navigation">
+      <h2>Quick Navigation</h2>
+      <a href="food.html">Food Entry</a>
+      <a href="history.html">History</a>
+      <a href="profileManagement.html">Profile</a>
+
+      
+    </section>
+  </main>
+  <<script src="dashboard.js"></script>
+</body>
+
+</html>

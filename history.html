@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CalTracker History</title>
+  <link rel="stylesheet" href="historystyle.css">
+  
+
+
+</head>
+
+<body>
+  <h1>Food History</h1>
+  <div class="historyButton">
+  <button id= "dailyButton">Daily History</button>
+  <button id= "weeklyButton">Weekly  History</button>
+  </div>
+<!-- Daily history -->  
+<div id="dailySection">
+
+  <label for="selectedDate">Select Date:</label>
+
+  <input type="date" id="selectedDate">
+  
+  <h2>Daily Calorie Total</h2>
+  <p id = "dailyTotal"> 0 Calories </p>
+  <h2>Food</h2>
+  <ul id="historyList"></ul>
+  
+  </div> 
+<div id="weeklySection" style="display: none;"> 
+  
+  <h2>Weekly History</h2>
+
+<label for="selectedWeek">Select a date:</label>
+<input type="date" id="selectedWeek">
+
+<p id="weekRange"></p>
+<h2>Weekly Food Entries</h2>
+<ul id="weeklyHistoryList"></ul>
+
+<h2>Daily Calorie Breakdown</h2>
+<ul id= "weeklyDailyTotals"></ul>
+
+<h2>Weekly Calorie Total</h2>
+<p id="weeklyTotal">0 Calories</p>
+
+
+
+
+</div> 
+  
+  <button id="Dashboard" onclick="window.location.href='dashboard.html'">
+  Back to Dashboard 
+</button>
+  
+  <script src="history.js"></script>
+</body>
+
+</html>
